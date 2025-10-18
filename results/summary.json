@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "source": "Youtube Fintech Video",
+    "analysis_type": "Entity Sentiment, Sentiment, and Content Classification"
+  },
+  "overall_sentiment": {
+    "score": -0.7,
+    "magnitude": 0.7
+  },
+  "content_categories": [
+    {
+      "name": "/Finance/Banking",
+      "confidence": 0.57
+    },
+    {
+      "name": "/Business & Industrial",
+      "confidence": 0.52
+    }
+  ],
+  "praises": [],
+  "pain_points": [],
+  "key_topics": [
+    {
+      "topic": "position",
+      "mentions": 4,
+      "type": "OTHER"
+    },
+    {
+      "topic": "money",
+      "mentions": 4,
+      "type": "OTHER"
+    },
+    {
+      "topic": "banks",
+      "mentions": 3,
+      "type": "ORGANIZATION"
+    },
+    {
+      "topic": "someone",
+      "mentions": 3,
+      "type": "PERSON"
+    },
+    {
+      "topic": "tech",
+      "mentions": 3,
+      "type": "ORGANIZATION"
+    },
+    {
+      "topic": "fintech",
+      "mentions": 2,
+      "type": "OTHER"
+    },
+    {
+      "topic": "business",
+      "mentions": 2,
+      "type": "OTHER"
+    },
+    {
+      "topic": "1997",
+      "mentions": 2,
+      "type": "DATE"
+    },
+    {
+      "topic": "bill gates",
+      "mentions": 1,
+      "type": "PERSON"
+    },
+    {
+      "topic": "banking",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "ai",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "extent",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "technology",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "dinosaurs",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "anyone",
+      "mentions": 1,
+      "type": "PERSON"
+    },
+    {
+      "topic": "research",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "services",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "everything",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "dis",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "piece",
+      "mentions": 1,
+      "type": "WORK_OF_ART"
+    },
+    {
+      "topic": "payment systems",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "use",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "job",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "lot",
+      "mentions": 1,
+      "type": "OTHER"
+    },
+    {
+      "topic": "tech thing",
+      "mentions": 1,
+      "type": "OTHER"
+    }
+  ],
+  "full_transcript": "Bill Gates once said banking is necessary banks are not to what extent could AI or fintech replace traditional Banks I think first of all I remember him saying Banks of dinosaurs I spoke to him about it in 1997 and he obviously he was dead wrong he probably agreed to that but but he's not wrong the technology changes everything and if anyone is complacent or arrogant or think that because you have a big position there you get a big position tomorrow that's a mistake and but then you have to find what is banking someone's going to have to hold the money so someone's going to have to move them the money so it's going to have to raise the money someone's going to have to do research you know around money those services will still be around and you know hopefully we're doing it and using a lot of tech to do a better job at it but I've always thought it's very possible that some tech thing you know dis Intimates a piece of that and I've been writing about you know big Tech going to our business we got fintech but we also have big Tech and they will embed Payment Systems in there I'm not against that I would be against unfair use of their position to dominate us in a business"
+}
