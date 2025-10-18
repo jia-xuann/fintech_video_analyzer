@@ -1,0 +1,17 @@
+# Ignore environment and secret files
+.env
+api-key.json
+
+# Ignore Python artifacts
+__pycache__/
+*.pyc
+
+# Ignore editor and OS-specific files
+.vscode/
+*.DS_Store
+
+# Ignore IDE configuration files
+launch.json
+
+
+
